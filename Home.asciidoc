@@ -4,6 +4,7 @@ Welcome to the creabshits wiki!
 MongoDB
 +++ </summary><div> +++
 
+- default port 27017
 - config file default path
 
     On Linux /etc/mongod.conf
