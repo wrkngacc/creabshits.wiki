@@ -4,10 +4,10 @@ Welcome to the creabshits wiki!
 MongoDB
 +++ </summary><div> +++
 
-config file default path
-On Linux /etc/mongod.conf
-On Windows <install directory>/bin/mongod.cfg
-On macOS /usr/local/etc/mongod.conf
+- config file default path
+    On Linux /etc/mongod.conf
+    On Windows <install directory>/bin/mongod.cfg
+    On macOS /usr/local/etc/mongod.conf
 
 +++ </div></details> +++
 
