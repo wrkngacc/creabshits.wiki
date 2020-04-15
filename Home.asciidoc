@@ -1,4 +1,8 @@
-Welcome to the creabshits wiki!
++++ <details><summary> +++
+IntelliJ IDEA
++++ </summary><div> +++
+- @formatter:off
++++ </div></details> +++
 
 +++ <details><summary> +++
 MongoDB
